@@ -273,6 +273,13 @@
         font-family: 'Fjalla One', sans-serif;
     }
 
+    #header-primo-form label>h2>svg {
+        margin-bottom: -8px;
+        vertical-align: bottom;
+        width: 30px;
+        width: clamp(1rem, 3.25vw, 30px);
+    }
+
     #header-primo-input {
         padding: 0 1rem 0 2.5rem;
         height: 2.5em;
@@ -371,7 +378,7 @@
 
 
     .s-lg-tab-content,
-    div#s-lg-guide-main>div.row>div#s-lg-col-2.col-md-9{
+    div#s-lg-guide-main>div.row>div#s-lg-col-2.col-md-9 {
         border: 3px solid #8c2131;
         border: 3px solid var(--calvin-red);
         border: 3px solid #333;
@@ -432,7 +439,7 @@
 
     /* style entire navigation */
     div#s-lg-guide-tabs,
-    div#s-lg-guide-main > div.row > div#s-lg-col-1.col-md-3 > div.s-lg-col-boxes{
+    div#s-lg-guide-main>div.row>div#s-lg-col-1.col-md-3>div.s-lg-col-boxes {
         padding: clamp(0px, 1vw, 1rem);
         border: 1px solid #5b798c;
         border-radius: 1rem;
@@ -625,6 +632,12 @@
         background-color: #eee !important;
         ;
     }
+
+    .s-lib-profile-image img {
+        width: 95%;
+        max-width: 250px;
+    }
+
 
     /* END Profile Box */
 
@@ -1119,10 +1132,12 @@
             margin: 0 1.5rem;
         }
 
-        /* Guide Header Everything Primo Search */
-        form#header-primo-form svg {
-            display:none;
+        /* header search box */
+        #header-primo-form label>h2>svg {
+            margin-bottom: 0;
+            vertical-align: middle;
         }
+
 
         /* site search */
         #s-srch-tabs .active button.active {
